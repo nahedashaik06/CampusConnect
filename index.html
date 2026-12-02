@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - College Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CampusConnect</h1>
+        <p>Discover. Participate. Connect.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome to CampusConnect!</h2>
+            <p>Discover exciting events happening at your college.</p>
+        </section>
+
+        <!-- Search Bar -->
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for events..."
+            >
+        </section>
+
+        <!-- Events -->
+        <section class="events-section">
+
+            <h2>Upcoming Events</h2>
+            <div class="filter-buttons">
+    <button onclick="filterEvents('all')">All Events</button>
+    <button onclick="filterEvents('technical')">Technical</button>
+    <button onclick="filterEvents('workshop')">Workshop</button>
+    <button onclick="filterEvents('cultural')">Cultural</button>
+</div>
+
+            <div class="event-container">
+
+                <!-- Technical Event -->
+                <div class="event-card technical">
+
+                    <img src="images/technical.jpg"
+                         alt="Technical Fest">
+
+                    <h3>Technical Fest</h3>
+
+                    <p><strong>Date:</strong> 15 December 2026</p>
+
+                    <p><strong>Venue:</strong> College Auditorium</p>
+
+                    <p>Explore technology and innovation.</p>
+
+                </div>
+
+                <!-- Workshop -->
+                <div class="event-card workshop">
+
+                    <img src="images/workshop.jpg"
+                         alt="Web Development Workshop">
+
+                    <h3>Web Development Workshop</h3>
+
+                    <p><strong>Date:</strong> 18 December 2026</p>
+
+                    <p><strong>Venue:</strong> Computer Lab</p>
+
+                    <p>Learn the basics of web development.</p>
+
+                </div>
+
+                <!-- Cultural Event -->
+                <div class="event-card cultural">
+
+                    <img src="images/cultural.jpg"
+                         alt="Cultural Fest">
+
+                    <h3>Cultural Fest</h3>
+
+                    <p><strong>Date:</strong> 22 December 2026</p>
+
+                    <p><strong>Venue:</strong> College Ground</p>
+
+                    <p>Enjoy music, dance and performances.</p>
+
+                </div>
+<button class="register-btn" onclick="registerEvent(this)">
+    Register Now
+</button>
+<button class="details-btn" onclick="showDetails(this)">
+    View Details
+</button>
+            </div>
+            <p id="noResults" style="display:none; text-align:center; margin:20px;">
+    No events found!
+</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CampusConnect | College Events Dashboard</p>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
